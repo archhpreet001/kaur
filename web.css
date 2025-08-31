@@ -1,0 +1,236 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: aliceblue;
+}
+
+button{
+    width: 100px;
+    height: 33px;
+    background-color: #ff9900;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+
+}
+
+header{
+    background-color: black;
+    color: white;
+    height: 60px;
+    font-size: 18PX;;
+
+}
+
+.main-list a{
+   text-decoration: none; 
+   color: white;
+}
+
+
+.container{
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+nav ul li{
+    list-style: none;
+    display: inline;
+    margin-right: 25px;
+    font-size: 20PX;
+}
+
+.logo{
+    font-size: 50px;
+    font-style: italic;
+
+}
+
+.head-image{
+    height: 800px;
+    background: url(ulvi-safari-Mb6M52y_flw-unsplash.jpg);
+     background-size: cover;
+     text-align: center;
+     padding: 300px;
+}
+
+.head-image h2{
+    font-size: 50px;
+    margin: 10px;
+    font-style: italic;
+}
+
+.head-image p{
+    font-size: 25px;
+    margin: 10px;
+}
+
+#ff {
+    margin-top: 790px;
+}
+
+.recipe-card img{
+    width: 300px;
+   
+}
+
+
+.recipe-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    
+}
+
+.recipe-card{
+    background-color: cornsilk;
+    padding: 25px;
+    
+}
+
+.recipe-card h2{
+    font-size: 50px;
+    font-style: italic;
+}
+
+.recipe-card li{
+    font-size: 20px;
+}
+
+.recipe-card h4{
+    font-size: 20px;
+}
+
+.recipes h3{
+    padding-top: 50px;
+    padding-bottom: 50px;
+    font-size: 70px;
+    font-style: italic;
+    text-align: center;
+    color: #333;
+}
+
+.recipe-card a{
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background-color: #333;
+    color: white;
+    font-size: 20px;
+    padding-top: 10px;
+    height: 40px;}
+
+footer {
+background-color: #000;
+}
+
+.footercontainer{
+    width: 100%;
+    padding: 70px,20px,30px;
+}
+
+.socialicons{
+    display: flex;
+    justify-content: center;
+    
+}
+
+.socialicons a{
+    text-decoration: none;
+    padding: 10px;
+    background-color: white;
+    margin: 10px;
+    border-radius: 50%;
+}
+
+.socialicons a i{
+    font-size: 10px;
+    color: black;
+    opacity: 0.9;
+}
+
+.socialicons a:hover{
+    background-color: #333;
+    transition: 0.5s;
+}
+
+.socialicons i:hover{
+    color: aliceblue;
+    transition: 0.5s;
+}
+
+.navfooter ul{
+    display: flex;
+    justify-content: center;
+}
+
+.navfooter ul li a{
+    color: aliceblue;
+    margin: 20px;
+    text-decoration: none;
+    font-size: 23px;
+    opacity: 0.7;
+    transition: 0.5s;
+}
+
+.navfooter ul li a:hover{
+    opacity: 1;
+}
+
+.footerbottom{
+    background-color: black;
+    padding: 20px;
+    text-align: center;
+}
+
+.footerbottom p{
+    color: white;
+    font-size: 20px;
+}
+
+.designer{
+    opacity: 0.7;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 400px;
+    margin: 0,5px;
+}
+
+.recipe-card:hover{
+    background-color:#000;
+    color: whitesmoke;
+    transition: 0.5s;
+}
+
+.recipe-card a:hover{
+    background-color: aliceblue;
+    color: #333;
+    transition: 0.5s;
+}
+
+.recipe-card img:hover{
+    opacity: 0.7sec;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
